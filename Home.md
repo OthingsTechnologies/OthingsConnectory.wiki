@@ -2,6 +2,21 @@
 
 El conector Othings puede imprimir por medio de bluetooth o por red
 
+Implementacion
+
+Agrega el repositorio de jitpack
+`allprojects {
+    repositories {
+        maven { url 'https://jitpack.io' }
+        google()
+        jcenter()
+    }
+}` 
+
+agrega la librería
+`implementation 'com.github.OthingsTechnologies:OthingsConnectory:1.0.4'`
+
+
 Los objetos principales son 2
 
 ## El objeto **BluetoothDevice** sirve para imprimir por bluetooth 
